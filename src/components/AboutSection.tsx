@@ -28,16 +28,16 @@ export function AboutSection() {
 
   return (
     <section id="about" className="py-24 px-6">
-      <div ref={ref} className="mx-auto max-w-5xl">
+      <div ref={ref} className="mx-auto w-full max-w-7xl">
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.5 }}
           className="mb-16"
         >
-          <div className="flex flex-col md:flex-row items-center gap-10">
-            {/* Text left */}
-            <div className="flex-1 text-center md:text-left">
+          <div className="flex flex-col md:flex-row items-stretch gap-0">
+            {/* Text left - 50% */}
+            <div className="flex-1 flex flex-col justify-center text-center md:text-left p-8 md:p-12">
               <span className="text-sm font-mono text-neon tracking-wider uppercase">Sobre mim</span>
               <h2 className="mt-2 text-3xl sm:text-4xl font-bold">
                 Quem é <span className="text-gradient">Artur Dantas</span>
@@ -50,14 +50,14 @@ export function AboutSection() {
               </p>
             </div>
 
-            {/* Photo right */}
+            {/* Photo right - 50% */}
             <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
               animate={inView ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="shrink-0"
+              className="flex-1 min-h-[400px] md:min-h-[500px]"
             >
-              <div className="relative w-56 h-56 sm:w-64 sm:h-64 rounded-2xl overflow-hidden border-2 border-primary/30 glow-primary">
+              <div className="relative w-full h-full rounded-2xl overflow-hidden border-2 border-primary/30 glow-primary">
                 <img
                   src={arturProfile}
                   alt="Artur Dantas Fernandes"
