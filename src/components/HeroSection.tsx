@@ -65,7 +65,7 @@ export function HeroSection() {
             Entrar em Contato
           </a>
           <a
-            href="https://github.com"
+            href="https://github.com/ArturFernandes1"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center h-11 w-11 rounded-lg border border-border bg-secondary text-foreground transition-all duration-200 hover:border-primary/50 hover:scale-105"
@@ -73,7 +73,7 @@ export function HeroSection() {
             <Github size={18} />
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/artur-fernandes-b9186926b/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center h-11 w-11 rounded-lg border border-border bg-secondary text-foreground transition-all duration-200 hover:border-primary/50 hover:scale-105"
