@@ -1,19 +1,44 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Navbar } from "@/components/Navbar";
+import { HeroSection } from "@/components/HeroSection";
+import { AboutSection } from "@/components/AboutSection";
+import { TechSection } from "@/components/TechSection";
+import { ExperienceSection } from "@/components/ExperienceSection";
+import { ContactSection } from "@/components/ContactSection";
+import { Footer } from "@/components/Footer";
 
 export const Route = createFileRoute("/")({
   component: Index,
+  head: () => ({
+    meta: [
+      { title: "Artur Dantas | Desenvolvedor Frontend" },
+      {
+        name: "description",
+        content:
+          "Portfólio de Artur Dantas Fernandes — Desenvolvedor Frontend especializado em Angular, React, TypeScript e interfaces modernas.",
+      },
+      { property: "og:title", content: "Artur Dantas | Desenvolvedor Frontend" },
+      {
+        property: "og:description",
+        content:
+          "Portfólio profissional de Artur Dantas — criando experiências digitais com foco em performance e design.",
+      },
+    ],
+  }),
 });
 
-// IMPORTANT: Replace this placeholder. For sites with multiple pages (About, Services, Contact, etc.),
-// create separate route files (about.tsx, services.tsx, contact.tsx) — don't put all pages in this file.
-function PlaceholderIndex() {
-  return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
-    </div>
-  );
-}
-
 function Index() {
-  return <PlaceholderIndex />;
+  return (
+    <>
+      <Navbar />
+      <main>
+        <HeroSection />
+        <AboutSection />
+        <TechSection />
+        <ExperienceSection />
+        <ContactSection />
+      </main>
+      <Footer />
+    </>
+  );
 }
