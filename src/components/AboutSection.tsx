@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { GraduationCap, Code2, Wifi } from "lucide-react";
+import arturProfile from "@/assets/artur-profile.jpeg";
 
 export function AboutSection() {
   const ref = useRef(null);
@@ -32,18 +33,40 @@ export function AboutSection() {
           initial={{ opacity: 0, y: 40 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.5 }}
-          className="text-center mb-16"
+          className="mb-16"
         >
-          <span className="text-sm font-mono text-neon tracking-wider uppercase">Sobre mim</span>
-          <h2 className="mt-2 text-3xl sm:text-4xl font-bold">
-            Quem é <span className="text-gradient">Artur Dantas</span>
-          </h2>
-          <p className="mt-4 max-w-2xl mx-auto text-muted-foreground leading-relaxed">
-            Desenvolvedor Front-end apaixonado por tecnologia, com experiência em Angular,
-            otimização de performance, integração com APIs REST e criação de interfaces
-            modernas e responsivas. Formado em Telemática pelo IFPB, com bagagem adicional
-            em suporte técnico N1 com foco em redes.
-          </p>
+          <div className="flex flex-col md:flex-row items-center gap-10">
+            {/* Text left */}
+            <div className="flex-1 text-center md:text-left">
+              <span className="text-sm font-mono text-neon tracking-wider uppercase">Sobre mim</span>
+              <h2 className="mt-2 text-3xl sm:text-4xl font-bold">
+                Quem é <span className="text-gradient">Artur Dantas</span>
+              </h2>
+              <p className="mt-4 text-muted-foreground leading-relaxed">
+                Desenvolvedor Front-end apaixonado por tecnologia, com experiência em Angular,
+                otimização de performance, integração com APIs REST e criação de interfaces
+                modernas e responsivas. Formado em Telemática pelo IFPB, com bagagem adicional
+                em suporte técnico N1 com foco em redes.
+              </p>
+            </div>
+
+            {/* Photo right */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={inView ? { opacity: 1, scale: 1 } : {}}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="shrink-0"
+            >
+              <div className="relative w-56 h-56 sm:w-64 sm:h-64 rounded-2xl overflow-hidden border-2 border-primary/30 glow-primary">
+                <img
+                  src={arturProfile}
+                  alt="Artur Dantas Fernandes"
+                  className="w-full h-full object-cover object-top"
+                  loading="lazy"
+                />
+              </div>
+            </motion.div>
+          </div>
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-6">
