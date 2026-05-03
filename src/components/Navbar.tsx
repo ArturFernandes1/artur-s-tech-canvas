@@ -3,8 +3,9 @@ import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
+  {label: "Início", href: "#home" },
   { label: "Sobre", href: "#about" },
-  { label: "Tecnologias", href: "#tech" },
+  { label: "Habilidades", href: "#tech" },
   { label: "Experiência", href: "#experience" },
   { label: "Contato", href: "#contact" },
 ];
@@ -24,13 +25,13 @@ export function Navbar() {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.5 }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "glass border-b border-border" : "bg-transparent"
-      }`}
+    className={`fixed top-0 left-0 right-0 z-50 border-b transition-all duration-300 ${
+  scrolled ? "glass border-white/20" : "bg-transparent border-transparent"
+}`}
     >
       <div className="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between">
-        <a href="#" className="text-xl font-bold text-gradient">
-          {"<AD />"}
+        <a href="#" className="text-2xl font-bold text-gradient">
+          {"<Artur Fernandes />"}
         </a>
 
         {/* Desktop */}
@@ -39,8 +40,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
-            >
+              className="text-sm text-muted-foreground hover:text-[#6784f7] transition-colors duration-200">
               {link.label}
             </a>
           ))}
