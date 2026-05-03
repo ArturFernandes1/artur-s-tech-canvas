@@ -10,22 +10,6 @@ import { ScrollToTop } from "@/components/ScrollToTop";
 
 export const Route = createFileRoute("/")({
   component: Index,
-  head: () => ({
-    meta: [
-      { title: "Artur Dantas | Desenvolvedor Frontend" },
-      {
-        name: "description",
-        content:
-          "Portfólio de Artur Dantas Fernandes — Desenvolvedor Frontend especializado em Angular, React, TypeScript e interfaces modernas.",
-      },
-      { property: "og:title", content: "Artur Dantas | Desenvolvedor Frontend" },
-      {
-        property: "og:description",
-        content:
-          "Portfólio profissional de Artur Dantas — criando experiências digitais com foco em performance e design.",
-      },
-    ],
-  }),
 });
 
 function Index() {
