@@ -1,7 +1,7 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Download } from "lucide-react";
-import arturProfile from "@/assets/artur-profile.jpeg";
+import arturProfile from "@/assets/artur-profile.png";
 
 export function AboutSection() {
   const ref = useRef(null);
@@ -62,7 +62,8 @@ export function AboutSection() {
 
             <div className="pt-4">
               <a
-                href="#contact"
+                href="/artur-fernandes-cv.pdf"
+                download="Artur-Fernandes-CV.pdf"
                 className="inline-flex items-center gap-2 rounded-lg border border-primary/40 bg-primary/10 px-5 py-2.5 text-sm font-semibold text-primary transition-all duration-200 hover:bg-primary/20"
               >
                 Download CV <Download size={16} />
