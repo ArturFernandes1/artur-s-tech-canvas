@@ -3,8 +3,9 @@ import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
+  { label: "Início", href: "#hero" },
   { label: "Sobre", href: "#about" },
-  { label: "Tecnologias", href: "#tech" },
+  { label: "Habilidades", href: "#tech" },
   { label: "Experiência", href: "#experience" },
   { label: "Contato", href: "#contact" },
 ];
@@ -28,13 +29,12 @@ export function Navbar() {
         scrolled ? "glass border-b border-border" : "bg-transparent"
       }`}
     >
-      <div className="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between">
-        <a href="#" className="text-xl font-bold text-gradient">
-          {"<AD />"}
+      <div className="mx-auto max-w-7xl px-6 py-5 flex items-center justify-between">
+        <a href="#hero" className="text-xl font-bold text-primary font-mono">
+          {"<Artur Fernandes />"}
         </a>
 
-        {/* Desktop */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-10">
           {navLinks.map((link) => (
             <a
               key={link.href}
@@ -46,16 +46,15 @@ export function Navbar() {
           ))}
         </div>
 
-        {/* Mobile toggle */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
           className="md:hidden text-foreground"
+          aria-label="Menu"
         >
           {mobileOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
 
-      {/* Mobile menu */}
       {mobileOpen && (
         <motion.div
           initial={{ opacity: 0, y: -10 }}
