@@ -27,7 +27,7 @@ export function AboutSection() {
             transition={{ duration: 0.6 }}
             className="flex justify-center md:justify-start"
           >
-            <div className="relative w-full max-w-sm aspect-square rounded-2xl overflow-hidden border-2 border-primary/40 glow-primary">
+            <div className="relative w-full max-w-sm aspect-square rounded-2xl overflow-hidden">
               <img
                 src={arturProfile}
                 alt="Artur Dantas Fernandes"

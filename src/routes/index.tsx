@@ -4,6 +4,7 @@ import { HeroSection } from "@/components/HeroSection";
 import { AboutSection } from "@/components/AboutSection";
 import { TechSection } from "@/components/TechSection";
 import { ExperienceSection } from "@/components/ExperienceSection";
+import { ProjectsSection } from "@/components/ProjectsSection";
 import { ContactSection } from "@/components/ContactSection";
 import { Footer } from "@/components/Footer";
 import { ScrollToTop } from "@/components/ScrollToTop";
@@ -21,6 +22,7 @@ function Index() {
         <AboutSection />
         <TechSection />
         <ExperienceSection />
+        <ProjectsSection />
         <ContactSection />
       </main>
       <Footer />

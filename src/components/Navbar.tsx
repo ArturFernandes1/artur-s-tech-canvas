@@ -7,6 +7,7 @@ const navLinks = [
   { label: "Sobre", href: "#about" },
   { label: "Habilidades", href: "#tech" },
   { label: "Experiência", href: "#experience" },
+  { label: "Projetos", href: "#projects" },
   { label: "Contato", href: "#contact" },
 ];
 
@@ -39,7 +40,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-muted-foreground hover:text-[#5E7EFF] transition-colors duration-200"
+              className="relative text-sm text-muted-foreground hover:text-[#5E7EFF] transition-colors duration-200 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-[#5E7EFF] after:transition-all after:duration-300 hover:after:w-full"
             >
               {link.label}
             </a>
