@@ -60,14 +60,14 @@ export function Navbar() {
         <motion.div
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
-          className="md:hidden glass border-b border-border px-6 pb-4"
+          className="md:hidden glass border-b border-border px-6 py-4 flex flex-col items-center gap-3"
         >
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
               onClick={() => setMobileOpen(false)}
-              className="block py-2 text-sm text-muted-foreground hover:text-[#5E7EFF] transition-colors"
+              className="relative inline-block py-1 text-sm text-muted-foreground hover:text-[#5E7EFF] transition-colors duration-200 after:content-[''] after:absolute after:left-0 after:-bottom-0.5 after:h-[2px] after:w-0 after:bg-[#5E7EFF] after:transition-all after:duration-300 hover:after:w-full"
             >
               {link.label}
             </a>
